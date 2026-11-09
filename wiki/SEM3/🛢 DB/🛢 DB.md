@@ -5,5 +5,6 @@ Vorlesungsnotizen zu Datenbanken (Dozent: Dr. Harald Pfefferkorn): Datenbankansa
 
 - [[1. Einführung in Datenbanken]]
 - [[2. Historische Datenmodelle]]
+- [[3. Das relationale Modell]]
 
 ## Übungen
