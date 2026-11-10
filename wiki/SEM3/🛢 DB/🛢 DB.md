@@ -8,5 +8,6 @@ Vorlesungsnotizen zu Datenbanken (Dozent: Dr. Harald Pfefferkorn): Datenbankansa
 - [[3. Das relationale Modell]]
 - [[4. Datenbankentwurf]]
 - [[5. Datenbankentwurf 2]]
+- [[6. Relationale Entwurfstheorie]]
 
 ## Übungen
