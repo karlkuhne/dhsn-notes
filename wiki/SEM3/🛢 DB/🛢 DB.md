@@ -10,6 +10,7 @@ Vorlesungsnotizen zu Datenbanken (Dozent: Dr. Harald Pfefferkorn): Datenbankansa
 - [[5. Datenbankentwurf 2]]
 - [[6. Relationale Entwurfstheorie]]
 - [[7. Relationale Anfragesprachen 2]]
+- [[9. Physische Datenorganisation]]
 - [[15. Betriebliche Anwendungen]]
 - [[16. Big Data]]
 
