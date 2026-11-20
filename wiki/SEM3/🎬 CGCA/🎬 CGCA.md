@@ -10,6 +10,7 @@ Vorlesungsnotizen zu Computergrafik und Computeranimation (Dozent: Arnd Vitzthum
 - [[5. Zeichnen von Kreisen und Kurven]]
 - [[6. Linienstile, dicke Linien und Antialiasing]]
 - [[7. Füllen von Polygonen]]
+- [[8. Clipping]]
 
 ## Übungen
 
