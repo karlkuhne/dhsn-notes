@@ -1,0 +1,21 @@
+Edit Image 1 (Paolo Veronese, "Madonna of the Cuccina Family", c. 1571) into an UNFINISHED intermediate stage: the monochrome underpainting (Venetian "abbozzo" / dead colouring) as it looked in the studio, after the underdrawing and before any colour and any detail were applied. This is NOT a finished grisaille painting – it is a working layer. Keep the composition, every figure and the framing EXACTLY aligned with Image 1 – same aspect ratio (approx. 2.39:1), no cropping, no shifting.
+
+What the underpainting does: it only fixes the large forms and the distribution of light and shadow. Paint everything in broad, flat masses of warm grey (lead white, black and earth pigments), with fast, loose, clearly visible brushstrokes; some areas are smoothed and scraped flat with a palette knife, leaving horizontal pulled streaks – use the X-rays Image 5 and Image 6 only as reference for this brush-and-knife texture (render it as a normal painting, not as an X-ray). Light falls from the left: lead-white lights are laid in boldly on faces, hands and the white shawl, shadows as simple dark planes. Brightness values follow my value study Image 2.
+
+Leave out everything that only comes with the colour layers:
+- faces are only modelled as light and dark planes: no eyelashes, no fine features, no individual hair strands, no finished expressions
+- no fabric details, no embroidery, no lace, no jewellery, no pearls, no buttons
+- no brocade pattern on the curtain, no marble veining on the columns, no stripes on the children's clothes
+- no gold, no chalice details – just the grey shape
+- no windows or ornaments drawn in detail on the palace – only its light and shadow masses
+- no local colours at all; the only hint of colour is the sky, laid in as a pale, cool bluish-grey first layer
+Fresh surface: no varnish, no yellowing, no craquelure. Thin places may let the warm-white ground and some black underdrawing lines show through.
+
+IMPORTANT – figure of Faith (woman in the white shawl, top centre): at this stage she still has her ORIGINAL head pose, painted solid and opaque – NOT the head of Image 1, and NO second head. Her head sits further to the right and lower than today, bowed strongly forward and down to the right, seen in three-quarter profile looking down towards the man below her; hair at the back of the head (upper left); her neck runs diagonally from the chin down to the left into the neckline of the shawl. Image 3 shows the exact position and pose; the X-ray Image 4 (the RIGHT head) is the historical evidence – the head was already painted in lead white at this stage. Paint it in the same loose underpainting manner as everything else, not as a pasted or flat shape.
+
+Image 2 is my schematic layout and defines values and positions; Images 1, 5, 6 define the painterly handling. High resolution, no text, no frame.
+
+
+--- Falls der Kopf des Glaubens misslingt: nur Kopf und Hals maskieren, Bilder 3 und 4 anhängen ---
+
+Only inside the masked area: repaint the head of the young woman exactly in the pose of the RIGHT head in the X-ray reference – three-quarter profile, bowed strongly forward and down to the right, eyes looking down, hair gathered at the back of the head (upper left), neck running diagonally from the chin down-left into the neckline. Match position and size of the layout reference. Paint it solid and opaque in the same loose grey underpainting manner as the surrounding image; there must be only ONE head. Do not touch anything outside the mask.

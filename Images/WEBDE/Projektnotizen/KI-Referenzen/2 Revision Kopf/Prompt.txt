@@ -1,0 +1,3 @@
+Image 1 is the grey underpainting of a painting, Image 2 is the underdrawing of the same painting. The underpainting is painted on top of this underdrawing, so the figures must match it.
+
+In Image 1, the head of the young woman in the white shawl (top centre) is too big. Make her head and neck exactly the same size, position and pose as in the underdrawing Image 2. Change nothing else in Image 1.
