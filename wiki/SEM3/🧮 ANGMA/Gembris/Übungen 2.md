@@ -73,38 +73,37 @@ Hinweise: [[2. Numerik#2.6.4 Numerische Integration: Trapez-Verfahren|Trapez-Ver
 
 **Lösung**
 
-Zunächst die Ableitungen beider Polynome:
+Skizze: $f$ liegt links auf $[x_0, x_1]$, $g$ rechts auf $[x_1, x_2]$. Beide treffen sich bei $(x_1|y_1)$; auch $(x_0|y_0)$ und $(x_2|y_2)$ liegen auf der Kurve.
+
+Die Ableitungen:
 
 $$f'(x) = 3a_3x^2 + 2a_2x + a_1, \qquad f''(x) = 6a_3x + 2a_2$$
 
 $$g'(x) = 3b_3x^2 + 2b_2x + b_1, \qquad g''(x) = 6b_3x + 2b_2$$
 
-**Interpolationsbedingungen:** Jedes Polynom muss die Punkte seines Intervalls treffen, die Nahtstelle $x_1$ also beide:
+**Die sechs Gleichungen** aus den Forderungen an Nahtstelle und Stützpunkte:
 
-$$a_3x_0^3 + a_2x_0^2 + a_1x_0 + a_0 = y_0 \qquad (1)$$
+1. $f(x_1) = g(x_1)$ (1. Gl.):
+$$a_3x_1^3 + a_2x_1^2 + a_1x_1 + a_0 = b_3x_1^3 + b_2x_1^2 + b_1x_1 + b_0$$
 
-$$a_3x_1^3 + a_2x_1^2 + a_1x_1 + a_0 = y_1 \qquad (2)$$
+2. $f'(x_1) = g'(x_1)$ (2. Gl.):
+$$3a_3x_1^2 + 2a_2x_1 + a_1 = 3b_3x_1^2 + 2b_2x_1 + b_1$$
 
-$$b_3x_1^3 + b_2x_1^2 + b_1x_1 + b_0 = y_1 \qquad (3)$$
+3. $f''(x_1) = g''(x_1)$ (3. Gl.):
+$$6a_3x_1 + 2a_2 = 6b_3x_1 + 2b_2$$
 
-$$b_3x_2^3 + b_2x_2^2 + b_1x_2 + b_0 = y_2 \qquad (4)$$
+4. $f(x_0) = y_0$ (4. Gl.):
+$$a_3x_0^3 + a_2x_0^2 + a_1x_0 + a_0 = y_0$$
 
-**Stetigkeit an der Nahtstelle:** Die Funktionswerte stimmen wegen (2) und (3) bereits überein. Neu kommen nur die erste und zweite Ableitung hinzu:
+5. $f(x_1) = y_1$ (5. Gl.):
+$$a_3x_1^3 + a_2x_1^2 + a_1x_1 + a_0 = y_1$$
 
-$$3a_3x_1^2 + 2a_2x_1 + a_1 = 3b_3x_1^2 + 2b_2x_1 + b_1 \qquad (5)$$
+6. $g(x_2) = y_2$ (6. Gl.):
+$$b_3x_2^3 + b_2x_2^2 + b_1x_2 + b_0 = y_2$$
 
-$$6a_3x_1 + 2a_2 = 6b_3x_1 + 2b_2 \qquad (6)$$
+**Ziel:** $a_0$ bis $a_3$ und $b_0$ bis $b_3$ bestimmen – das sind **8 Variablen**.
 
-**Zählen der Gleichungen:** Es gibt **8 Unbekannte** ($a_0, \dots, a_3, b_0, \dots, b_3$), aber nur **6 Gleichungen**. Die Koeffizienten sind also **nicht vollständig bestimmt** – es bleiben **2 Freiheitsgrade**.
-
-Es müssen zwei zusätzliche Randbedingungen vorgegeben werden. Üblich sind:
-
-- **Natürlicher Spline:** $f''(x_0) = 0$ und $g''(x_2) = 0$, also
-$$6a_3x_0 + 2a_2 = 0 \qquad (7)$$
-$$6b_3x_2 + 2b_2 = 0 \qquad (8)$$
-- **Eingespannter Spline:** die Ableitungen an den Rändern, $f'(x_0)$ und $g'(x_2)$, sind vorgegeben.
-
-Mit zwei solchen Bedingungen entstehen 8 Gleichungen für 8 Unbekannte; das lineare Gleichungssystem ist dann eindeutig lösbar (siehe [[2. Numerik#2.7.4 Gaußsches Eliminationsverfahren|Gaußsches Eliminationsverfahren]] und Aufgabe A4).
+Mit 6 Gleichungen für 8 Unbekannte bleiben **2 Freiheitsgrade**: die Koeffizienten sind also **nicht vollständig bestimmt**. Es fehlen zwei Randbedingungen, z. B. $f''(x_0) = 0$ und $g''(x_2) = 0$ (natürlicher Spline) oder vorgegebene Ableitungen $f'(x_0)$ und $g'(x_2)$ (eingespannter Spline). Mit zwei solchen Bedingungen sind es 8 Gleichungen für 8 Unbekannte (siehe [[2. Numerik#2.7.4 Gaußsches Eliminationsverfahren|Gaußsches Eliminationsverfahren]] und Aufgabe A4).
 
 **Explizite Darstellung für den natürlichen Spline**
 
