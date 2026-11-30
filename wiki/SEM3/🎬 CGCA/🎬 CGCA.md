@@ -11,6 +11,7 @@ Vorlesungsnotizen zu Computergrafik und Computeranimation (Dozent: Arnd Vitzthum
 - [[6. Linienstile, dicke Linien und Antialiasing]]
 - [[7. Füllen von Polygonen]]
 - [[8. Clipping]]
+- [[9. Geometrische Grundobjekte Oberflächen]]
 
 ## Übungen
 
