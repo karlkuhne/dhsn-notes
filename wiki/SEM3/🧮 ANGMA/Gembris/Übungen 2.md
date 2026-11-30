@@ -108,7 +108,13 @@ Mit zwei solchen Bedingungen entstehen 8 Gleichungen für 8 Unbekannte; das line
 
 **Explizite Darstellung für den natürlichen Spline**
 
-Mit den Intervallbreiten $h_0 = x_1 - x_0$, $h_1 = x_2 - x_1$ und den Momenten $M_i = S''(x_i)$ gilt $M_0 = M_2 = 0$. Aus der Stetigkeit der ersten Ableitung bei $x_1$ folgt:
+Mit den Intervallbreiten $h_0 = x_1 - x_0$, $h_1 = x_2 - x_1$ und den Momenten $M_i = S''(x_i)$ gilt $M_0 = M_2 = 0$.
+
+**Herleitung:** Für ein Intervall $[x_i, x_{i+1}]$ hat die Ableitung an den Enden die Werte
+
+$$S_i'(x_i) = \frac{y_{i+1}-y_i}{h_i} - \frac{h_i}{6}(2M_i+M_{i+1}), \qquad S_i'(x_{i+1}) = \frac{y_{i+1}-y_i}{h_i} + \frac{h_i}{6}(M_i+2M_{i+1}).$$
+
+Gleichsetzen von $S_0'(x_1)$ und $S_1'(x_1)$ und Multiplikation mit $6$ liefert:
 
 $$h_0M_0 + 2(h_0+h_1)M_1 + h_1M_2 = 6\left(\frac{y_2-y_1}{h_1} - \frac{y_1-y_0}{h_0}\right)$$
 
