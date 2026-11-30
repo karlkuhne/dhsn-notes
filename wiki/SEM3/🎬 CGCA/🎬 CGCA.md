@@ -14,6 +14,7 @@ Vorlesungsnotizen zu Computergrafik und Computeranimation (Dozent: Arnd Vitzthum
 - [[9. Geometrische Grundobjekte Oberflächen]]
 - [[10. Geometrische Grundobjekte Volumenmodelle]]
 - [[11. Geometrische Transformationen]]
+- [[12. Orthogonale und perspektivische Projektion]]
 
 ## Übungen
 
