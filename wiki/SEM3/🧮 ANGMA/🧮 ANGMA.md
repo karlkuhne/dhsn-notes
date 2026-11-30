@@ -17,3 +17,4 @@ Stochastik (deskriptive Statistik, Wahrscheinlichkeitstheorie, schließende Stat
 
 ### Gembris
 - [[wiki/SEM3/🧮 ANGMA/Gembris/Übungen]]
+- [[Übungen 2]]
