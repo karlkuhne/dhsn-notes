@@ -14,5 +14,6 @@ Vorlesungsnotizen zu Datenbanken (Dozent: Dr. Harald Pfefferkorn): Datenbankansa
 - [[9. Physische Datenorganisation]]
 - [[15. Betriebliche Anwendungen]]
 - [[16. Big Data]]
+- [[17. Mehrbenutzersynchronisation]]
 
 ## Übungen
