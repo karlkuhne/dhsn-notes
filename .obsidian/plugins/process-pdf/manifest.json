@@ -1,0 +1,9 @@
+{
+  "id": "process-pdf",
+  "name": "Process PDF",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "PDFs per Drag & Drop an den Claude-Code-Skill /process-pdf übergeben und den Fortschritt verfolgen.",
+  "author": "Karl Kuhne",
+  "isDesktopOnly": true
+}

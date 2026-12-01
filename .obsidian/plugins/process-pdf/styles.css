@@ -1,0 +1,190 @@
+.process-pdf-view {
+	display: flex;
+	flex-direction: column;
+	gap: var(--size-4-3);
+	padding: var(--size-4-3);
+}
+
+/* Drop-Zone */
+.process-pdf-drop {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: var(--size-2-2);
+	padding: var(--size-4-6) var(--size-4-3);
+	border: 2px dashed var(--background-modifier-border);
+	border-radius: var(--radius-l);
+	color: var(--text-muted);
+	text-align: center;
+	cursor: pointer;
+	transition: border-color 120ms ease, background-color 120ms ease;
+}
+.process-pdf-drop:hover,
+.process-pdf-drop.is-over {
+	border-color: var(--interactive-accent);
+	background-color: var(--background-modifier-hover);
+	color: var(--text-normal);
+}
+.process-pdf-drop-icon svg {
+	width: 28px;
+	height: 28px;
+}
+.process-pdf-drop-sub {
+	font-size: var(--font-ui-smaller);
+}
+
+/* Liste */
+.process-pdf-list {
+	display: flex;
+	flex-direction: column;
+	gap: var(--size-4-2);
+}
+.process-pdf-toolbar {
+	display: flex;
+	justify-content: flex-end;
+}
+
+/* Job-Karte */
+.process-pdf-job {
+	display: flex;
+	flex-direction: column;
+	gap: var(--size-4-2);
+	padding: var(--size-4-3);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-m);
+	background-color: var(--background-primary-alt);
+}
+.process-pdf-job-head {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: var(--size-4-2);
+}
+.process-pdf-job-title {
+	font-weight: var(--font-semibold);
+	word-break: break-all;
+}
+.process-pdf-badge {
+	flex-shrink: 0;
+	padding: 1px 8px;
+	border-radius: var(--radius-s);
+	font-size: var(--font-ui-smaller);
+	background-color: var(--background-modifier-border);
+}
+.process-pdf-job.is-running .process-pdf-badge {
+	background-color: var(--interactive-accent);
+	color: var(--text-on-accent);
+}
+.process-pdf-job.is-done .process-pdf-badge {
+	background-color: rgba(var(--color-green-rgb), 0.2);
+	color: var(--color-green);
+}
+.process-pdf-job.is-error .process-pdf-badge {
+	background-color: rgba(var(--color-red-rgb), 0.2);
+	color: var(--color-red);
+}
+.process-pdf-job-meta {
+	display: flex;
+	gap: var(--size-4-3);
+	color: var(--text-muted);
+	font-size: var(--font-ui-smaller);
+	font-variant-numeric: tabular-nums;
+}
+
+/* Schritte */
+.process-pdf-steps {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: var(--size-2-2);
+}
+.process-pdf-step-bar {
+	height: 4px;
+	border-radius: 2px;
+	background-color: var(--background-modifier-border);
+}
+.process-pdf-step-label {
+	margin-top: 3px;
+	font-size: var(--font-ui-smaller);
+	color: var(--text-faint);
+}
+.process-pdf-step.is-done .process-pdf-step-bar {
+	background-color: var(--color-green);
+}
+.process-pdf-step.is-active .process-pdf-step-bar {
+	background-color: var(--interactive-accent);
+	animation: process-pdf-pulse 1.4s ease-in-out infinite;
+}
+.process-pdf-step.is-active .process-pdf-step-label {
+	color: var(--text-normal);
+}
+.process-pdf-step.is-failed .process-pdf-step-bar {
+	background-color: var(--color-red);
+}
+@keyframes process-pdf-pulse {
+	50% {
+		opacity: 0.4;
+	}
+}
+
+.process-pdf-error {
+	font-size: var(--font-ui-small);
+	color: var(--color-red);
+	white-space: pre-wrap;
+}
+.process-pdf-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--size-2-2);
+}
+.process-pdf-actions button {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--size-2-2);
+}
+.process-pdf-btn-icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+}
+.process-pdf-btn-icon svg {
+	width: 14px;
+	height: 14px;
+}
+
+/* Modal */
+.process-pdf-source {
+	margin-bottom: var(--size-4-2);
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+	word-break: break-all;
+}
+
+/* Buttons: Hand-Cursor, deutliche Hover-Farbe, kein Übergang */
+.process-pdf-view button,
+.process-pdf-modal button {
+	cursor: pointer;
+	transition: none;
+}
+.process-pdf-view button:hover,
+.process-pdf-modal button:hover {
+	background-color: var(--background-modifier-border-hover);
+	color: var(--text-normal);
+}
+.process-pdf-view button.mod-cta:hover,
+.process-pdf-modal button.mod-cta:hover {
+	background-color: color-mix(in srgb, var(--interactive-accent) 88%, white);
+	color: var(--text-on-accent);
+}
+
+.process-pdf-filelist {
+	max-height: 200px;
+	overflow-y: auto;
+	margin-bottom: var(--size-4-3);
+	padding: var(--size-4-2);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-m);
+	background-color: var(--background-primary-alt);
+	font-family: var(--font-monospace);
+	font-size: var(--font-ui-smaller);
+	word-break: break-all;
+}
