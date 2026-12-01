@@ -18,6 +18,7 @@ Vorlesungsnotizen zu Computergrafik und Computeranimation (Dozent: Arnd Vitzthum
 - [[13. Projektion]]
 - [[14. Visibilitätsberechnung]]
 - [[15. Lichtquellen und lokale Beleuchtung]]
+- [[16. Texturen und Transparenz]]
 
 ## Übungen
 
