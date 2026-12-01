@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" font-family="sans-serif" font-size="13">
+<defs>
+<marker id="b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#3b82c4"/></marker>
+<marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#e08a2e"/></marker>
+<marker id="g" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#8a8f98"/></marker>
+</defs>
+<text x="150" y="22" text-anchor="middle" fill="#8a8f98" font-weight="bold">Non-Zero: Windungszahl entlang der Scan Line</text>
+<text x="500" y="22" text-anchor="middle" fill="#8a8f98" font-weight="bold">Regel pro Kante</text>
+<polygon points="150,65 202.9,227.8 64.4,127.2 235.6,127.2 97.1,227.8" fill="#3b82c4" fill-opacity="0.2" fill-rule="nonzero" stroke="none"/>
+<g stroke="#3b82c4" stroke-width="2" stroke-opacity="1" marker-end="url(#b)">
+<line x1="150" y1="65" x2="199" y2="217"/>
+<line x1="202.9" y1="227.8" x2="68" y2="130"/>
+<line x1="64.4" y1="127.2" x2="230" y2="127.2"/>
+<line x1="235.6" y1="127.2" x2="101" y2="225"/>
+<line x1="97.1" y1="227.8" x2="146" y2="75"/>
+</g>
+<line x1="20" y1="155" x2="290" y2="155" stroke="#e08a2e" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<g fill="#d9534f">
+<circle cx="102.7" cy="155" r="5"/><circle cx="120.7" cy="155" r="5"/><circle cx="179.3" cy="155" r="5"/><circle cx="197.3" cy="155" r="5"/>
+</g>
+<g fill="#e08a2e" font-weight="bold" text-anchor="middle">
+<text x="55" y="147">0</text>
+<text x="111.7" y="147">−1</text>
+<text x="150" y="147">−2</text>
+<text x="188.3" y="147">−1</text>
+<text x="245" y="147">0</text>
+</g>
+<text x="150" y="252" text-anchor="middle" fill="#8a8f98">Mitte: −2 ≠ 0, also gefüllt</text>
+<line x1="380" y1="60" x2="380" y2="130" stroke="#3b82c4" stroke-width="2" marker-end="url(#b)"/>
+<line x1="340" y1="95" x2="440" y2="95" stroke="#e08a2e" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<circle cx="380" cy="95" r="5" fill="#d9534f"/>
+<text x="460" y="92" fill="#e08a2e" font-weight="bold">+1</text>
+<text x="460" y="110" fill="#8a8f98">Kante zeigt nach unten</text>
+<line x1="380" y1="205" x2="380" y2="135" stroke="#3b82c4" stroke-width="2" marker-end="url(#b)"/>
+<line x1="340" y1="170" x2="440" y2="170" stroke="#e08a2e" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<circle cx="380" cy="170" r="5" fill="#d9534f"/>
+<text x="460" y="167" fill="#e08a2e" font-weight="bold">−1</text>
+<text x="460" y="185" fill="#8a8f98">Kante zeigt nach oben</text>
+<text x="500" y="240" text-anchor="middle" fill="#8a8f98">Fülle, wenn Summe ≠ 0</text>
+</svg>

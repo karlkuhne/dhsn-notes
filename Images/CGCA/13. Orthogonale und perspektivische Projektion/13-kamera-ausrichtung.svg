@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 370" font-family="sans-serif" font-size="13">
+<defs><marker id="ao" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e08a2e"/></marker><marker id="ag" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4aa66b"/></marker><marker id="ab" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b82c4"/></marker><marker id="ar" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d94f70"/></marker></defs>
+<text x="290.0" y="24.0" text-anchor="middle" fill="#8a8f98" font-size="13" font-weight="bold">Kameramodell: Standort und Ausrichtung</text>
+<path d="M330.0,60.0 L470.0,85.0 L470.0,275.0 L330.0,250.0 Z" fill="#3b82c4" fill-opacity="0.1" stroke="#3b82c4" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="345.0" y="52.0" text-anchor="start" fill="#3b82c4" font-size="14" font-weight="bold">PE</text>
+<line x1="80.0" y1="168.0" x2="500.0" y2="168.0" stroke="#8a8f98" stroke-width="1" stroke-dasharray="5 4"/>
+<circle cx="80" cy="168" r="14" fill="#e08a2e" fill-opacity="0.25" stroke="#e08a2e" stroke-width="2.5"/>
+<path d="M52.0,168.0 L72.0,159.0 L72.0,177.0 Z" fill="none" fill-opacity="1.0" stroke="#e08a2e" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="74.0" y="206.0" text-anchor="middle" fill="#e08a2e" font-size="14" font-weight="bold">PZ</text>
+<text x="74.0" y="223.0" text-anchor="middle" fill="#e08a2e" font-size="12">Projektionszentrum</text>
+<circle cx="400.0" cy="168.0" r="5" fill="#d94f70"/>
+<text x="408.0" y="190.0" text-anchor="start" fill="#d94f70" font-size="13" font-weight="bold">VRP</text>
+<line x1="400.0" y1="168.0" x2="290.0" y2="168.0" stroke="#e08a2e" stroke-width="3" marker-end="url(#ao)"/>
+<text x="345.0" y="144.0" text-anchor="middle" fill="#e08a2e" font-size="13" font-weight="bold">VPN = w</text>
+<line x1="400.0" y1="168.0" x2="455.0" y2="177.0" stroke="#3b82c4" stroke-width="3" marker-end="url(#ab)"/>
+<text x="452.0" y="198.0" text-anchor="start" fill="#3b82c4" font-size="15" font-weight="bold">u</text>
+<line x1="400.0" y1="168.0" x2="400.0" y2="92.0" stroke="#4aa66b" stroke-width="3" marker-end="url(#ag)"/>
+<text x="410.0" y="96.0" text-anchor="start" fill="#4aa66b" font-size="15" font-weight="bold">v</text>
+<line x1="400.0" y1="168.0" x2="368.0" y2="98.0" stroke="#4aa66b" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="360.0" y="90.0" text-anchor="end" fill="#4aa66b" font-size="12" font-weight="bold">VUP</text>
+<text x="290.0" y="292.0" text-anchor="middle" fill="#8a8f98" font-size="13" font-weight="bold">w = VPN / |VPN|</text>
+<text x="290.0" y="312.0" text-anchor="middle" fill="#8a8f98" font-size="13" font-weight="bold">u = VUP × w (auf Länge 1 normiert)</text>
+<text x="290.0" y="332.0" text-anchor="middle" fill="#8a8f98" font-size="13" font-weight="bold">v = w × u</text>
+<text x="290.0" y="356.0" text-anchor="middle" fill="#8a8f98" font-size="12">VUP darf schief sein: Daraus wird v, das senkrecht auf VPN steht.</text>
+</svg>

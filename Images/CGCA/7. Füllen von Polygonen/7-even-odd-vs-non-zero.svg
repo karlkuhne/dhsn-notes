@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 240" font-family="sans-serif" font-size="13">
+<text x="140" y="22" text-anchor="middle" fill="#8a8f98" font-weight="bold">Even-Odd</text>
+<text x="420" y="22" text-anchor="middle" fill="#8a8f98" font-weight="bold">Non-Zero</text>
+<polygon points="140,40 192.9,202.8 54.4,102.2 225.6,102.2 87.1,202.8" fill="#3b82c4" fill-opacity="0.2" fill-rule="evenodd" stroke="#3b82c4" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="420,40 472.9,202.8 334.4,102.2 505.6,102.2 367.1,202.8" fill="#3b82c4" fill-opacity="0.2" fill-rule="nonzero" stroke="#3b82c4" stroke-width="2" stroke-linejoin="round"/>
+<text x="140" y="228" text-anchor="middle" fill="#8a8f98">Mitte: 2 Schnittpunkte (gerade), leer</text>
+<text x="420" y="228" text-anchor="middle" fill="#8a8f98">Mitte: Windungszahl −2, gefüllt</text>
+</svg>

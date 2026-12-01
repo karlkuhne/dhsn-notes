@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 770 565" font-family="sans-serif" font-size="14" fill="none" stroke="#888" stroke-width="1.5">
+  <text x="30" y="28.0" fill="#888" stroke="none" font-size="17" font-weight="bold" text-anchor="start">So entsteht ein Koeffizient (Beispiel b<tspan dy="3" font-size="10">1</tspan><tspan dy="-3">*</tspan>)</text>
+  <g transform="translate(0,45)">
+  <text x="30" y="115.0" fill="#e0603a" stroke="none" font-size="14" font-weight="bold" text-anchor="start">① Messwerte y<tspan dy="3" font-size="10">j</tspan></text>
+  <line x1="210" y1="110" x2="730" y2="110" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="30" y="245.0" fill="#2f7de1" stroke="none" font-size="14" font-weight="bold" text-anchor="start">② Welle sin(t)</text>
+  <line x1="210" y1="240" x2="730" y2="240" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="30" y="375.0" fill="#888" stroke="none" font-size="14" font-weight="bold" text-anchor="start">③ Produkt y<tspan dy="3" font-size="10">j</tspan> · sin(t<tspan dy="3" font-size="10">j</tspan>)</text>
+  <line x1="210" y1="370" x2="730" y2="370" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="210.0" y1="110" x2="210.0" y2="90.8" stroke="#e0603a" stroke-width="2"/><circle cx="210.0" cy="90.8" r="5" fill="#e0603a" stroke="none"/>
+  <line x1="275.0" y1="110" x2="275.0" y2="52.4" stroke="#e0603a" stroke-width="2"/><circle cx="275.0" cy="52.4" r="5" fill="#e0603a" stroke="none"/>
+  <line x1="340.0" y1="110" x2="340.0" y2="28.4" stroke="#e0603a" stroke-width="2"/><circle cx="340.0" cy="28.4" r="5" fill="#e0603a" stroke="none"/>
+  <line x1="405.0" y1="110" x2="405.0" y2="71.6" stroke="#e0603a" stroke-width="2"/><circle cx="405.0" cy="71.6" r="5" fill="#e0603a" stroke="none"/>
+  <line x1="470.0" y1="110" x2="470.0" y2="119.6" stroke="#e0603a" stroke-width="2"/><circle cx="470.0" cy="119.6" r="5" fill="#e0603a" stroke="none"/>
+  <line x1="535.0" y1="110" x2="535.0" y2="167.6" stroke="#e0603a" stroke-width="2"/><circle cx="535.0" cy="167.6" r="5" fill="#e0603a" stroke="none"/>
+  <line x1="600.0" y1="110" x2="600.0" y2="153.2" stroke="#e0603a" stroke-width="2"/><circle cx="600.0" cy="153.2" r="5" fill="#e0603a" stroke="none"/>
+  <line x1="665.0" y1="110" x2="665.0" y2="124.4" stroke="#e0603a" stroke-width="2"/><circle cx="665.0" cy="124.4" r="5" fill="#e0603a" stroke="none"/>
+  <polyline stroke="#2f7de1" stroke-width="2.5" points="210.0,240.0 212.6,238.5 215.2,237.0 217.8,235.5 220.4,234.0 223.0,232.5 225.6,231.0 228.2,229.5 230.8,228.1 233.4,226.6 236.0,225.2 238.6,223.7 241.2,222.3 243.8,220.9 246.4,219.6 249.0,218.2 251.6,216.9 254.2,215.6 256.8,214.3 259.4,213.0 262.0,211.8 264.6,210.6 267.2,209.4 269.8,208.3 272.4,207.1 275.0,206.1 277.6,205.0 280.2,204.0 282.8,203.0 285.4,202.1 288.0,201.2 290.6,200.3 293.2,199.5 295.8,198.7 298.4,197.9 301.0,197.2 303.6,196.6 306.2,195.9 308.8,195.4 311.4,194.8 314.0,194.3 316.6,193.9 319.2,193.5 321.8,193.2 324.4,192.9 327.0,192.6 329.6,192.4 332.2,192.2 334.8,192.1 337.4,192.0 340.0,192.0 342.6,192.0 345.2,192.1 347.8,192.2 350.4,192.4 353.0,192.6 355.6,192.9 358.2,193.2 360.8,193.5 363.4,193.9 366.0,194.3 368.6,194.8 371.2,195.4 373.8,195.9 376.4,196.6 379.0,197.2 381.6,197.9 384.2,198.7 386.8,199.5 389.4,200.3 392.0,201.2 394.6,202.1 397.2,203.0 399.8,204.0 402.4,205.0 405.0,206.1 407.6,207.1 410.2,208.3 412.8,209.4 415.4,210.6 418.0,211.8 420.6,213.0 423.2,214.3 425.8,215.6 428.4,216.9 431.0,218.2 433.6,219.6 436.2,220.9 438.8,222.3 441.4,223.7 444.0,225.2 446.6,226.6 449.2,228.1 451.8,229.5 454.4,231.0 457.0,232.5 459.6,234.0 462.2,235.5 464.8,237.0 467.4,238.5 470.0,240.0 472.6,241.5 475.2,243.0 477.8,244.5 480.4,246.0 483.0,247.5 485.6,249.0 488.2,250.5 490.8,251.9 493.4,253.4 496.0,254.8 498.6,256.3 501.2,257.7 503.8,259.1 506.4,260.4 509.0,261.8 511.6,263.1 514.2,264.4 516.8,265.7 519.4,267.0 522.0,268.2 524.6,269.4 527.2,270.6 529.8,271.7 532.4,272.9 535.0,273.9 537.6,275.0 540.2,276.0 542.8,277.0 545.4,277.9 548.0,278.8 550.6,279.7 553.2,280.5 555.8,281.3 558.4,282.1 561.0,282.8 563.6,283.4 566.2,284.1 568.8,284.6 571.4,285.2 574.0,285.7 576.6,286.1 579.2,286.5 581.8,286.8 584.4,287.1 587.0,287.4 589.6,287.6 592.2,287.8 594.8,287.9 597.4,288.0 600.0,288.0 602.6,288.0 605.2,287.9 607.8,287.8 610.4,287.6 613.0,287.4 615.6,287.1 618.2,286.8 620.8,286.5 623.4,286.1 626.0,285.7 628.6,285.2 631.2,284.6 633.8,284.1 636.4,283.4 639.0,282.8 641.6,282.1 644.2,281.3 646.8,280.5 649.4,279.7 652.0,278.8 654.6,277.9 657.2,277.0 659.8,276.0 662.4,275.0 665.0,273.9 667.6,272.9 670.2,271.7 672.8,270.6 675.4,269.4 678.0,268.2 680.6,267.0 683.2,265.7 685.8,264.4 688.4,263.1 691.0,261.8 693.6,260.4 696.2,259.1 698.8,257.7 701.4,256.3 704.0,254.8 706.6,253.4 709.2,251.9 711.8,250.5 714.4,249.0 717.0,247.5 719.6,246.0 722.2,244.5 724.8,243.0 727.4,241.5 730.0,240.0"/>
+  <circle cx="210.0" cy="240.0" r="5" fill="#2f7de1" stroke="none"/>
+  <circle cx="275.0" cy="206.1" r="5" fill="#2f7de1" stroke="none"/>
+  <circle cx="340.0" cy="192.0" r="5" fill="#2f7de1" stroke="none"/>
+  <circle cx="405.0" cy="206.1" r="5" fill="#2f7de1" stroke="none"/>
+  <circle cx="470.0" cy="240.0" r="5" fill="#2f7de1" stroke="none"/>
+  <circle cx="535.0" cy="273.9" r="5" fill="#2f7de1" stroke="none"/>
+  <circle cx="600.0" cy="288.0" r="5" fill="#2f7de1" stroke="none"/>
+  <circle cx="665.0" cy="273.9" r="5" fill="#2f7de1" stroke="none"/>
+  <rect x="197.0" y="370.0" width="26" height="0.0" fill="#2f7de1" fill-opacity="0.35" stroke="#2f7de1" stroke-width="1"/>
+  <text x="210.0" y="364.0" fill="#888" stroke="none" font-size="11" font-weight="normal" text-anchor="middle">0</text>
+  <rect x="262.0" y="329.3" width="26" height="40.7" fill="#2f7de1" fill-opacity="0.35" stroke="#2f7de1" stroke-width="1"/>
+  <text x="275.0" y="323.3" fill="#888" stroke="none" font-size="11" font-weight="normal" text-anchor="middle">0,85</text>
+  <rect x="327.0" y="288.4" width="26" height="81.6" fill="#2f7de1" fill-opacity="0.35" stroke="#2f7de1" stroke-width="1"/>
+  <text x="340.0" y="282.4" fill="#888" stroke="none" font-size="11" font-weight="normal" text-anchor="middle">1,70</text>
+  <rect x="392.0" y="342.8" width="26" height="27.2" fill="#2f7de1" fill-opacity="0.35" stroke="#2f7de1" stroke-width="1"/>
+  <text x="405.0" y="336.8" fill="#888" stroke="none" font-size="11" font-weight="normal" text-anchor="middle">0,57</text>
+  <rect x="457.0" y="370.0" width="26" height="0.0" fill="#e0603a" fill-opacity="0.35" stroke="#e0603a" stroke-width="1"/>
+  <text x="470.0" y="385.0" fill="#888" stroke="none" font-size="11" font-weight="normal" text-anchor="middle">0</text>
+  <rect x="522.0" y="329.3" width="26" height="40.7" fill="#2f7de1" fill-opacity="0.35" stroke="#2f7de1" stroke-width="1"/>
+  <text x="535.0" y="323.3" fill="#888" stroke="none" font-size="11" font-weight="normal" text-anchor="middle">0,85</text>
+  <rect x="587.0" y="326.8" width="26" height="43.2" fill="#2f7de1" fill-opacity="0.35" stroke="#2f7de1" stroke-width="1"/>
+  <text x="600.0" y="320.8" fill="#888" stroke="none" font-size="11" font-weight="normal" text-anchor="middle">0,90</text>
+  <rect x="652.0" y="359.8" width="26" height="10.2" fill="#2f7de1" fill-opacity="0.35" stroke="#2f7de1" stroke-width="1"/>
+  <text x="665.0" y="353.8" fill="#888" stroke="none" font-size="11" font-weight="normal" text-anchor="middle">0,21</text>
+  <text x="30" y="448.0" fill="#2f7de1" stroke="none" font-size="16" font-weight="bold" text-anchor="start">Summe der Balken × 2/k  =  b<tspan dy="3" font-size="10">1</tspan><tspan dy="-3">*</tspan> ≈ 1,27</text>
+  <text x="30" y="474.0" fill="#888" stroke="none" font-size="13" font-weight="normal" text-anchor="start">Passt die Welle zu den Messwerten (beide gleichzeitig positiv oder negativ), sind die Balken überwiegend blau</text>
+  <text x="30" y="494.0" fill="#888" stroke="none" font-size="13" font-weight="normal" text-anchor="start">und die Summe wird groß. Passt sie nicht, heben sich die Balken auf und die Summe bleibt klein.</text>
+  </g>
+</svg>

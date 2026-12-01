@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 248" font-family="sans-serif" font-size="13">
+<defs><marker id="ao" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e08a2e"/></marker></defs>
+<text x="110.0" y="24.0" text-anchor="middle" fill="#8a8f98" font-size="15" font-weight="bold">Translation</text>
+<text x="110.0" y="42.0" text-anchor="middle" fill="#8a8f98" font-size="12">T(dx, dy, dz)</text>
+<path d="M40.0,160.0 L100.0,160.0 L100.0,140.0 L60.0,140.0 L60.0,120.0 L90.0,120.0 L90.0,100.0 L60.0,100.0 L60.0,70.0 L40.0,70.0 Z" fill="none" fill-opacity="1.0" stroke="#8a8f98" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<path d="M130.0,135.0 L190.0,135.0 L190.0,115.0 L150.0,115.0 L150.0,95.0 L180.0,95.0 L180.0,75.0 L150.0,75.0 L150.0,45.0 L130.0,45.0 Z" fill="#3b82c4" fill-opacity="0.25" stroke="#3b82c4" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="70.0" y1="115.0" x2="158.0" y2="90.0" stroke="#e08a2e" stroke-width="2" marker-end="url(#ao)"/>
+<text x="110.0" y="205.0" text-anchor="middle" fill="#8a8f98" font-size="12">Verschieben</text>
+<text x="340.0" y="24.0" text-anchor="middle" fill="#8a8f98" font-size="15" font-weight="bold">Skalierung</text>
+<text x="340.0" y="42.0" text-anchor="middle" fill="#8a8f98" font-size="12">S(sx, sy, sz)</text>
+<path d="M270.0,160.0 L330.0,160.0 L330.0,140.0 L290.0,140.0 L290.0,120.0 L320.0,120.0 L320.0,100.0 L290.0,100.0 L290.0,70.0 L270.0,70.0 Z" fill="none" fill-opacity="1.0" stroke="#8a8f98" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<path d="M270.0,160.0 L372.0,160.0 L372.0,146.0 L304.0,146.0 L304.0,132.0 L355.0,132.0 L355.0,118.0 L304.0,118.0 L304.0,97.0 L270.0,97.0 Z" fill="#3b82c4" fill-opacity="0.25" stroke="#3b82c4" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="340.0" y="205.0" text-anchor="middle" fill="#8a8f98" font-size="12">Strecken und Stauchen</text>
+<text x="570.0" y="24.0" text-anchor="middle" fill="#8a8f98" font-size="15" font-weight="bold">Rotation</text>
+<text x="570.0" y="42.0" text-anchor="middle" fill="#8a8f98" font-size="12">Rz(θ)</text>
+<path d="M500.0,160.0 L560.0,160.0 L560.0,140.0 L520.0,140.0 L520.0,120.0 L550.0,120.0 L550.0,100.0 L520.0,100.0 L520.0,70.0 L500.0,70.0 Z" fill="none" fill-opacity="1.0" stroke="#8a8f98" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<path d="M530.0,160.0 L579.1,125.6 L567.7,109.2 L534.9,132.1 L523.4,115.8 L548.0,98.6 L536.5,82.2 L512.0,99.4 L494.8,74.8 L478.4,86.3 Z" fill="#3b82c4" fill-opacity="0.25" stroke="#3b82c4" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="570.0" y="205.0" text-anchor="middle" fill="#8a8f98" font-size="12">Drehen um die Achse</text>
+<text x="345.0" y="235.0" text-anchor="middle" fill="#8a8f98" font-size="12">Grau gestrichelt: Ausgangsform, blau: Ergebnis (hier in der xy-Ebene gezeichnet)</text>
+</svg>

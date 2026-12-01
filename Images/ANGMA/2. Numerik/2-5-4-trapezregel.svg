@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 770 360" font-family="sans-serif" font-size="14" fill="none" stroke="#888" stroke-width="1.5">
+  <text x="30" y="28.0" fill="#888" stroke="none" font-size="17" font-weight="bold" text-anchor="start">Trapezregel: Die Fläche unter der Kurve aus Trapezen zusammensetzen</text>
+  <polygon points="60.0,170 60.0,146.0 143.8,98.0 143.8,170" fill="#2f7de1" fill-opacity="0.22" stroke="#2f7de1" stroke-width="1"/>
+  <polygon points="143.8,170 143.8,98.0 227.5,68.0 227.5,170" fill="#2f7de1" fill-opacity="0.22" stroke="#2f7de1" stroke-width="1"/>
+  <polygon points="227.5,170 227.5,68.0 311.2,122.0 311.2,170" fill="#2f7de1" fill-opacity="0.22" stroke="#2f7de1" stroke-width="1"/>
+  <polygon points="311.2,170 311.2,122.0 395.0,182.0 395.0,170" fill="#2f7de1" fill-opacity="0.22" stroke="#2f7de1" stroke-width="1"/>
+  <polygon points="395.0,170 395.0,182.0 478.8,242.0 478.8,170" fill="#e0603a" fill-opacity="0.22" stroke="#e0603a" stroke-width="1"/>
+  <polygon points="478.8,170 478.8,242.0 562.5,224.0 562.5,170" fill="#e0603a" fill-opacity="0.22" stroke="#e0603a" stroke-width="1"/>
+  <polygon points="562.5,170 562.5,224.0 646.2,188.0 646.2,170" fill="#e0603a" fill-opacity="0.22" stroke="#e0603a" stroke-width="1"/>
+  <polygon points="646.2,170 646.2,188.0 730.0,146.0 730.0,170" fill="#2f7de1" fill-opacity="0.22" stroke="#2f7de1" stroke-width="1"/>
+  <line x1="60" y1="170" x2="730" y2="170"/>
+  <polyline stroke="#888" stroke-width="2" points="60.0,146.0 143.8,98.0 227.5,68.0 311.2,122.0 395.0,182.0 478.8,242.0 562.5,224.0 646.2,188.0 730.0,146.0"/>
+  <circle cx="60.0" cy="146.0" r="5.5" fill="#e0603a" stroke="none"/>
+  <circle cx="143.8" cy="98.0" r="5.5" fill="#e0603a" stroke="none"/>
+  <circle cx="227.5" cy="68.0" r="5.5" fill="#e0603a" stroke="none"/>
+  <circle cx="311.2" cy="122.0" r="5.5" fill="#e0603a" stroke="none"/>
+  <circle cx="395.0" cy="182.0" r="5.5" fill="#e0603a" stroke="none"/>
+  <circle cx="478.8" cy="242.0" r="5.5" fill="#e0603a" stroke="none"/>
+  <circle cx="562.5" cy="224.0" r="5.5" fill="#e0603a" stroke="none"/>
+  <circle cx="646.2" cy="188.0" r="5.5" fill="#e0603a" stroke="none"/>
+  <line x1="60" y1="158.8" x2="730" y2="158.8" stroke="#2f7de1" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="675" y="150.8" fill="#2f7de1" stroke="none" font-size="12.5" font-weight="bold" text-anchor="end">Mittelwert = a<tspan dy="3" font-size="10">0</tspan><tspan dy="-3">*/2</tspan> ≈ 0,19</text>
+  <text x="30" y="284.0" fill="#888" stroke="none" font-size="13" font-weight="normal" text-anchor="start">Je ein Trapez zwischen zwei Messpunkten (blau: über der Achse, orange: darunter).</text>
+  <text x="30" y="310.0" fill="#888" stroke="none" font-size="13" font-weight="normal" text-anchor="start">Zählt man alle Trapeze zusammen und teilt durch die Länge, erhält man den Mittelwert der Messwerte.</text>
+  <text x="30" y="338.0" fill="#888" stroke="none" font-size="13.5" font-weight="bold" text-anchor="start">So wird aus dem Integral für a<tspan dy="3" font-size="10">0</tspan><tspan dy="-3"> eine</tspan> einfache Summe der Messwerte.</text>
+</svg>

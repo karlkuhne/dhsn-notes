@@ -17,3 +17,9 @@ Vorlesungsnotizen zu Datenbanken (Dozent: Dr. Harald Pfefferkorn): Datenbankansa
 - [[17. Mehrbenutzersynchronisation]]
 
 ## Übungen
+
+- [[1. Prozessmodellierung BPMN und EPK]]
+- [[2. Anforderungsanalyse und ER-Entwurf]]
+- [[3. Normalisierung und relationale Algebra]]
+- [[4. SQL Uni-DB]]
+- [[5. Transaktionen und Logging]]

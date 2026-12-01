@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 770 440" font-family="sans-serif" font-size="14" fill="none" stroke="#888" stroke-width="1.5">
+  <text x="30.0" y="28.0" fill="#888" stroke="none" font-size="17" font-weight="bold" text-anchor="start">Wie nah kommt man an die Steigung (Ableitung) im Punkt x?</text>
+  <line x1="60" y1="330" x2="710" y2="330" stroke-width="1"/>
+  <polyline stroke="#888" stroke-width="3" points="60.0,293.6 66.5,295.4 73.0,297.1 79.5,298.7 86.0,300.3 92.5,301.7 99.0,303.1 105.5,304.4 112.0,305.7 118.5,306.8 125.0,307.9 131.5,308.9 138.0,309.8 144.5,310.6 151.0,311.3 157.5,312.0 164.0,312.6 170.5,313.1 177.0,313.5 183.5,313.8 190.0,314.1 196.5,314.3 203.0,314.4 209.5,314.4 216.0,314.3 222.5,314.2 229.0,314.0 235.5,313.7 242.0,313.3 248.5,312.8 255.0,312.3 261.5,311.6 268.0,310.9 274.5,310.2 281.0,309.3 287.5,308.3 294.0,307.3 300.5,306.2 307.0,305.0 313.5,303.7 320.0,302.4 326.5,301.0 333.0,299.4 339.5,297.9 346.0,296.2 352.5,294.4 359.0,292.6 365.5,290.7 372.0,288.7 378.5,286.6 385.0,284.4 391.5,282.2 398.0,279.9 404.5,277.5 411.0,275.0 417.5,272.5 424.0,269.8 430.5,267.1 437.0,264.3 443.5,261.4 450.0,258.5 456.5,255.4 463.0,252.3 469.5,249.1 476.0,245.8 482.5,242.4 489.0,239.0 495.5,235.5 502.0,231.9 508.5,228.2 515.0,224.4 521.5,220.6 528.0,216.6 534.5,212.6 541.0,208.5 547.5,204.4 554.0,200.1 560.5,195.8 567.0,191.4 573.5,186.9 580.0,182.3 586.5,177.7 593.0,172.9 599.5,168.1 606.0,163.2 612.5,158.2 619.0,153.2 625.5,148.1 632.0,142.8 638.5,137.5 645.0,132.2 651.5,126.7 658.0,121.2 664.5,115.5 671.0,109.8 677.5,104.1 684.0,98.2 690.5,92.3 697.0,86.2 703.5,80.1 710.0,74.0"/>
+  <text x="673.7" y="108.5" fill="#888" stroke="none" font-size="15" font-weight="bold" text-anchor="start">f</text>
+  <line x1="178.2" y1="343.5" x2="562.3" y2="235.4" stroke="#888" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <line x1="178.2" y1="368.5" x2="606.6" y2="187.5" stroke="#e0603a" stroke-width="2.5" />
+  <line x1="148.6" y1="331.0" x2="562.3" y2="214.6" stroke="#2f7de1" stroke-width="2.5" />
+  <circle cx="207.7" cy="314.4" r="6" fill="#2f7de1" stroke="none"/>
+  <circle cx="355.5" cy="293.6" r="6" fill="#e0603a" stroke="none"/>
+  <circle cx="503.2" cy="231.2" r="6" fill="#e0603a" stroke="none"/>
+  <line x1="207.7" y1="314.4" x2="207.7" y2="330" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="207.7" y="350.0" fill="#888" stroke="none" font-size="13" font-weight="bold" text-anchor="middle">x−h</text>
+  <line x1="355.5" y1="293.6" x2="355.5" y2="330" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="355.5" y="350.0" fill="#888" stroke="none" font-size="13" font-weight="bold" text-anchor="middle">x</text>
+  <line x1="503.2" y1="231.2" x2="503.2" y2="330" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="503.2" y="350.0" fill="#888" stroke="none" font-size="13" font-weight="bold" text-anchor="middle">x+h</text>
+  <line x1="30" y1="70" x2="60" y2="70" stroke="#888" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <text x="68.0" y="75.0" fill="#888" stroke="none" font-size="13" font-weight="normal" text-anchor="start">echte Steigung f′(x) (Tangente): das wollen wir treffen</text>
+  <line x1="30" y1="94" x2="60" y2="94" stroke="#e0603a" stroke-width="2.5"/>
+  <text x="68.0" y="99.0" fill="#e0603a" stroke="none" font-size="13" font-weight="normal" text-anchor="start">Vorwärts: Gerade durch x und x+h. Zu steil, ungenau.</text>
+  <line x1="30" y1="118" x2="60" y2="118" stroke="#2f7de1" stroke-width="2.5"/>
+  <text x="68.0" y="123.0" fill="#2f7de1" stroke="none" font-size="13" font-weight="normal" text-anchor="start">Zentral: Gerade durch x−h und x+h. Parallel zur Tangente (hier exakt).</text>
+  <text x="30.0" y="400.0" fill="#888" stroke="none" font-size="13.5" font-weight="bold" text-anchor="start">Der zentrale Quotient schaut auf beide Seiten von x. Dadurch heben sich die Fehler weitgehend auf.</text>
+  <text x="30.0" y="420.0" fill="#888" stroke="none" font-size="12" font-weight="normal" text-anchor="start">(Beispiel: f(x) = 0,4x² + 0,3, x = 1, h = 1. Eine Parabel, dort ist der zentrale Quotient exakt.)</text>
+</svg>

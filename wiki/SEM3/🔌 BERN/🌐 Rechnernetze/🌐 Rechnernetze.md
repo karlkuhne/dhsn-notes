@@ -30,3 +30,7 @@ Vorlesungsnotizen zu Rechnernetzen (Modul BERN-30, Prof. Dr. habil. Luntovskyy):
 - [[8. Übung Transportschicht]]
 - [[9. Übung Verarbeitungsorientierte Schichten]]
 - [[10. Übung Internetdienste, Applikationen und Apps]]
+
+## Übersichten
+
+- [[Datenraten-Merkblatt]]
