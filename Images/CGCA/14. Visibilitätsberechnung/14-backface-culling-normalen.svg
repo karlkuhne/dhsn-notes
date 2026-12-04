@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 330" font-family="sans-serif" font-size="13">
+<defs>
+<marker id="ag" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2ea36b"/></marker>
+<marker id="ar" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e0524a"/></marker>
+<marker id="ab" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a8f98"/></marker>
+</defs>
+<text x="300" y="22" text-anchor="middle" fill="#8a8f98" font-weight="bold">Seitenansicht eines Solids, Blick in positive z-Richtung</text>
+<!-- Betrachter -->
+<circle cx="50" cy="170" r="6" fill="#8a8f98"/>
+<text x="50" y="196" text-anchor="middle" fill="#8a8f98" font-size="12">Betrachter</text>
+<line x1="60" y1="170" x2="150" y2="170" stroke="#8a8f98" stroke-width="1.5" marker-end="url(#ab)"/>
+<!-- Körper -->
+<path d="M230,170 L330,80 L450,170 L330,260 Z" fill="#3b82c4" fill-opacity="0.12" stroke="none"/>
+<line x1="230" y1="170" x2="330" y2="80" stroke="#2ea36b" stroke-width="3"/>
+<line x1="230" y1="170" x2="330" y2="260" stroke="#2ea36b" stroke-width="3"/>
+<line x1="330" y1="80" x2="450" y2="170" stroke="#e0524a" stroke-width="3" stroke-dasharray="7 5"/>
+<line x1="330" y1="260" x2="450" y2="170" stroke="#e0524a" stroke-width="3" stroke-dasharray="7 5"/>
+<!-- Normalen sichtbar -->
+<line x1="280" y1="125" x2="244" y2="92" stroke="#2ea36b" stroke-width="2.5" marker-end="url(#ag)"/>
+<line x1="280" y1="215" x2="244" y2="248" stroke="#2ea36b" stroke-width="2.5" marker-end="url(#ag)"/>
+<!-- Normalen unsichtbar -->
+<line x1="390" y1="125" x2="422" y2="88" stroke="#e0524a" stroke-width="2.5" marker-end="url(#ar)"/>
+<line x1="390" y1="215" x2="422" y2="252" stroke="#e0524a" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="196" y="86" text-anchor="end" fill="#2ea36b" font-size="12">Normale zeigt zum</text>
+<text x="196" y="102" text-anchor="end" fill="#2ea36b" font-size="12">Betrachter: sichtbar</text>
+<text x="196" y="262" text-anchor="end" fill="#2ea36b" font-size="12">n_z &lt; 0</text>
+<text x="440" y="76" fill="#e0524a" font-size="12">Normale zeigt weg:</text>
+<text x="440" y="92" fill="#e0524a" font-size="12">unsichtbar, n_z &gt; 0</text>
+<text x="440" y="270" fill="#e0524a" font-size="12">wird entfernt</text>
+<!-- z-Achse -->
+<line x1="30" y1="300" x2="570" y2="300" stroke="#8a8f98" stroke-width="1.2" marker-end="url(#ab)"/>
+<text x="576" y="305" fill="#8a8f98" font-style="italic" font-size="14">z</text>
+</svg>

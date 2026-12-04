@@ -43,6 +43,7 @@ Stochastik (deskriptive Statistik, Wahrscheinlichkeitstheorie, schließende Stat
 - [[12. Binomialverteilung]]
 - [[13. Stetige Verteilung]]
 - [[14. Gammafunktion]]
+- [[15. Statistik]]
 
 ## Übungen
 
@@ -65,3 +66,9 @@ Stochastik (deskriptive Statistik, Wahrscheinlichkeitstheorie, schließende Stat
 - [[Übung 6 Erwartungswert und Varianz]]
 - [[Übung 7 Stetige Verteilungen]]
 - [[Übung 8 Prüfungsvorbereitung]]
+- [[Übung 9 Aktienhandel]]
+
+## Klausurvorbereitung
+
+### Püstow
+- [[Formelsammlung]]

@@ -31,6 +31,10 @@ Vorlesungsnotizen zu Rechnernetzen (Modul BERN-30, Prof. Dr. habil. Luntovskyy):
 - [[9. Übung Verarbeitungsorientierte Schichten]]
 - [[10. Übung Internetdienste, Applikationen und Apps]]
 
+## Klausurvorbereitung
+
+- [[Probeklausur 2022]]
+
 ## Übersichten
 
 - [[Datenraten-Merkblatt]]
