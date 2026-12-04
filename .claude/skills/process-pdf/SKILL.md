@@ -101,6 +101,6 @@ Nach Schritt 4 kurze Zusammenfassung ausgeben und dabei **ausdrücklich nennen, 
 ✓ Pipeline abgeschlossen:
   - PDF: marker/input/<datei>
   - Wiki: wiki/SEM<n>/<emoji> <KÜRZEL>/<N>. <Titel>.md
-  - Bilder: Images/<KÜRZEL>/<N>. <Titel>/
+  - Bilder: images/<KÜRZEL>/<N>. <Titel>/
   - Reformatiert: <n> Blöcke (parallel)
 ```
